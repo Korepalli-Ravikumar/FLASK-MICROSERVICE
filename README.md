@@ -38,10 +38,10 @@ kubectl get pods
 minikube service flask-service
 ```
 
-## 📸 Screenshots
+## 📸 Screenshorts
 
 ### 1. Docker Image Built
-![Docker Image](01-docker-image-built.png)
+![Docker Image](screenshorts/01-docker-image-built.png)
 
 ### 2. Container Running
 ![Container](02-container-running.png)
