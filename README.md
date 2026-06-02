@@ -44,37 +44,40 @@ minikube service flask-service
 ![Docker Image](screenshorts/01-docker-image-built.png)
 
 ### 2. Container Running
-![Container](02-container-running.png)
+![Container](screenshorts/02-container-running.png)
 
 ### 3. App Home Endpoint
-![Home](03-app-home.png)
+![Home](screenshorts/03-app-home.png)
 
 ### 4. Health Endpoint
-![Health](04-app-health.png)
+![Health](screenshorts/04-app-health.png)
 
 ### 5. Info Endpoint
-![Info](05-app-info.png)
+![Info](screenshorts/05-app-info.png)
 
 ### 6. Docker Compose Running
-![Compose](06-docker-compose-running.png)
+![Compose](screenshorts/06-docker-compose-running.png)
 
 ### 7. Docker Hub Image
-![DockerHub](07-dockerhub-image.png)
+![DockerHub](screenshorts/07-dockerhub-image.png)
 
 ### 8. Minikube Cluster Running
-![Minikube](08-minikube-running.png)
+![Minikube](screenshorts/08-minikube-running.png)
 
 ### 9. Kubernetes Pods Running
-![Pods](09-kubernetes-pods-running.png)
+![Pods](screenshorts/09-kubernetes-pods-running.png)
 
 ### 10. Deployments and Services
-![Services](10-k8s-deployments-service.png)
+![Services](screenshorts/10-k8s-deployments-service.png)
 
 ### 11. App Running on Kubernetes
-![App K8s](11-app-on-kubernetes.png)
+![App K8s](screenshorts/11-app-on-kubernetes.png)
 
 ### 12. App Running on Kubernetes
-![App K8s](12-app-on-kubernetes.png)
+![App K8s](screenshorts/12-app-on-kubernetes.png)
+
+### 13. Final GitHub Repository
+![App K8s](screenshorts/13-github-repo-final.png)
 
 ## 📚 What I Learned
 - Building multi-stage Docker images to reduce image size
